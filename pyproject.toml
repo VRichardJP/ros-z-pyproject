@@ -1,0 +1,17 @@
+[project]
+name = "ros-z-pyproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ros-z-msgs-py"
+]
+
+[tool.uv.sources]
+ros-z-msgs-py = { path = "ros-z/crates/ros-z-msgs/python", editable = true }
+
+[dependency-groups]
+dev = [
+    "maturin>=1.13.1",
+]
